@@ -3,3 +3,11 @@
 
 ##Overview
 **large6-named** dynamically responds to DNS requests by matching the request against patterns defined in configuration file. This server can delivery both reverse (PTR) and forward (AAAA) lookups.
+
+###Features
+* IPv6 prefixes with variable length supported
+* Reverse lookup of internet numbers (PTR queries)
+* Forward lookup of internet numbers (AAAA queries)
+* Pattern-driven dynamic hostname generation
+* Authoritative server with SOA (Start-Of-Authority) and NS (Name-server) records
+* Support for special static entries (ie. gateways, servers, etc.), which are omitted from dynamic hostname generation
