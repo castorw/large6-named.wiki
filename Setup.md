@@ -1,4 +1,4 @@
-#Configuration
+#Setup
 Example configuration file can be found at <https://github.com/castorw/large6-named/blob/master/large6-named.conf.sample>. It is necessary to create a copy of this file with removed _.sample_ postfix. Therefore file named _large6-named.conf_ needs to be placed within the same directory the _large6-named.py_ is launched from.
 
 Configuration is in structured JSON format.
