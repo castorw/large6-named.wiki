@@ -14,7 +14,7 @@ Installation is easy for every user who had a little practice with Python.
   ```
 3. Copy the sample configuration to **large6-named.conf**
   ```bash
-  cp large6-named.conf.samle large6-named.conf
+  cp large6-named.conf.sample large6-named.conf
   ```
 4. Edit the configuration to fit your requirements
 5. Launch the **large6-named** server from its directory
