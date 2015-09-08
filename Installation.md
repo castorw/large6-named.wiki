@@ -1,5 +1,5 @@
 #Installation
-Installation is easy for every user who had a little practice with Python.
+Installation is easy for every user who had a little experience with Python.
 
 ##Requirements
 * Python 2.6 or later
