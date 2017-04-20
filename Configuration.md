@@ -1,16 +1,16 @@
-#Configuration
+# Configuration
 Example configuration file can be found at <https://github.com/castorw/large6-named/blob/master/large6-named.conf.sample>. It is necessary to create a copy of this file with removed _.sample_ postfix. Therefore file named _large6-named.conf_ needs to be placed within the same directory the _large6-named.py_ is launched from.
 
 Configuration is in structured JSON format.
 
-##Global Directives
+## Global Directives
 * **Configuration**
  * **ServerHostname** - _DNS representation of this name server_
  * **ServerAddress** - _IPv4 address for the server to listen on_
  * **ServerPort** - _UDP port for domain service to listen on_
 * **Prefixes** - _section containing prefixes configuration_
 
-##Prefix Directives
+## Prefix Directives
 Dictionary **Prefixes** from global directives section may contain one or more prefix configuration in the following format.
 
 * **< IPV6_CIDR >** - _IPv6 Classless inter-domain routing notation of prefix (eg. fe80:aaaa:bbbb:cccc::/64)_
@@ -31,17 +31,17 @@ Dictionary **Prefixes** from global directives section may contain one or more p
  * **NameServers** - _list of name servers authoritative for the zone_
  * **StaticEntries** - _list of static entries (described below)_
 
-###Record Pattern Substitutions
+### Record Pattern Substitutions
 You can use several substitutions which will represent the internet numbers in your hostnames.
 * **%f** - _full exploded IP protocol address_
 * **%r** - _remain of address after prefix (host address without prefix)_
 
-####Examples
+#### Examples
 RecordPattern set to **%f.ipv6.example.com** for prefix **fe80:1b:12ff:09a::/64** would resolve IPv6 address **fe80:1b:12ff:09a:bcd:1a:445:fa** to **fe80001b12ff09a0bcd001a044500fa.ipv6.example.com**.
 
 RecordPattern set to **%r.ipv6.example.com** for prefix **fe80:1b:12ff:09a::/64** would resolve IPv6 address **fe80:1b:12ff:09a:bcd:1a:445:fa** to **0bcd001a044500fa.ipv6.example.com**.
 
-###Static Entries
+### Static Entries
 Static entries allow you to specify unique hostnames for specific address within prefix for both reverse (PTR) and forward (AAAA) lookup.
 Basic configuration per entry is simple: **"fc00:bccd:efff:ffff::1": "gateway.ipv6.example.com"**
 
@@ -52,7 +52,7 @@ Advanced configuration may contain the following entries:
   * **ReverseLookup** - _if set to true reverse lookup will be enabled for this entry (default: true)_
   * **RecordTTL** - _specify different TTL for this record (by default follows global setting)_
 
-####Examples
+#### Examples
 Simple configuration:
 ```json
 "StaticEntries": {
