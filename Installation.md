@@ -1,12 +1,12 @@
-#Installation
+# Installation
 Installation is easy for every user who had a little experience with Python.
 
-##Requirements
+## Requirements
 * Python 2.6 or later
 * Python module **dnslib** (can be obtained by invoking **pip install dnslib**)
 * Python module **ipaddress** (can be obtained by invoking **pip install ipaddress**)
 
-##Setup guidelines
+## Setup guidelines
 1. Install Python2.6+ (depends on your platform)
 2. Install **dnslib** and **ipaddress** library
   ```bash
